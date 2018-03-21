@@ -33,7 +33,7 @@
 - 前端：Bootstrap/HTML5/Jquery/layer/Hui/B-Jui/HighCharts
 - 数据库相关：MySQL/SqlServer
 - 版本管理：Git/svn
-- 系统：Linux(目前)/windows
+- Linux常用命令, vim,目前主要在Linux系统上进行工作开发
 ## 其他
 - 使用过PhalApi开源接口框架为直播app写后台接口,使用阿里云oss SDK对象存储.
 ---      

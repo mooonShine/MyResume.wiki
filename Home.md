@@ -30,7 +30,7 @@
 # 技能清单
 - 后台：PHP,swoole,redis,mongo,memcache,go(自学中)
 - 后台框架：thinkphp,yaf,自己捣鼓过的框架(laravel,yii)
-- 前端：Bootstrap/HTML5/Jquery/layer
+- 前端：Bootstrap/HTML5/Jquery/layer/Hui/B-Jui
 - 数据库相关：MySQL/SqlServer
 - 版本管理：Git/svn
 - 系统：Linux(目前)/windows

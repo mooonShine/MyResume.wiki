@@ -4,8 +4,11 @@
 - 工作经验3年半
 - 博客：https://blog.zhsnow.com
 - Github：https://github.com/mooonShine
+- 期望城市:杭州
 - 期望职位：PHP后端工程师
 - 期望薪资：15-20w
+- 爱好:捣鼓各种新东西,研究祖传代码,最近自学golang中..吃
+# 联系方式
 - 联系电话：
 - Email：969487286@qq.com
 
@@ -26,9 +29,12 @@
 帮助站长轻松实现移动广告推广以及流量变现,主要负责管理后台,以及用户前台数据处理分析和展现等.
 # 技能清单
 - 后台：PHP,swoole,redis,mongo,memcache,go(自学中)
+- 后台框架：thinkphp,yaf,有过实践的框架(laravel,yii)
 - 前端框架：Bootstrap/HTML5/Jquery
 - 数据库相关：MySQL/SqlServer
 - 版本管理：Git/svn
+## 其他
+使用过PhalApi开源接口框架为直播app写后台接口,使用阿里云oss SDK对象存储.
 ---      
 # 致谢
 感谢您花时间阅读我的简历，期待能够得到同您面谈/面试的机会。

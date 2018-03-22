@@ -33,7 +33,8 @@
 - 内部管理后台
 - 代理平台
 - 公司官网
-- 使用过PhalApi开源接口框架为直播app提供接口,使用阿里云oss SDK对象存储.
+- 为移动端h5游戏提供后台接口
+- 使用PhalApi开源接口框架为直播app提供接口,使用阿里云oss SDK对象存储.
 # 技能清单
 - 后台：PHP,swoole,redis,mongo,memcache,go(自学中)
 - 后台框架：thinkphp,yaf,自己捣鼓过的框架(laravel,yii)
